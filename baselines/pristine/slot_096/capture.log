@@ -1,0 +1,37 @@
+{
+  "build": {
+    "command": "corepack yarn build",
+    "cwd": "baselines/pristine/slot_096/workspace/sharetribe__dev-docs__736e650d945b/dev-docs-736e650d945b05a5532c3a607b7147049a0c35aa",
+    "duration_sec": 216.846,
+    "exit_code": 0,
+    "stderr_path": "baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b/logs/build.stderr.log",
+    "stdout_path": "baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b/logs/build.stdout.log",
+    "timed_out": false
+  },
+  "capture": {
+    "command": "node productwebbench/tools/playwright_capture.js baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b/capture_config.json",
+    "cwd": "baselines/pristine/slot_096/workspace/sharetribe__dev-docs__736e650d945b/dev-docs-736e650d945b05a5532c3a607b7147049a0c35aa",
+    "duration_sec": 157.763,
+    "exit_code": 0,
+    "stderr_path": "baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b/logs/capture.stderr.log",
+    "stdout_path": "baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b/logs/capture.stdout.log",
+    "timed_out": false
+  },
+  "dev_server": {
+    "command": "node baselines/pristine/slot_096/workspace/sharetribe__dev-docs__736e650d945b/dev-docs-736e650d945b05a5532c3a607b7147049a0c35aa/node_modules/next/dist/bin/next",
+    "message": "HTTP 404",
+    "port": 4600,
+    "ready": true
+  },
+  "failure_stage": null,
+  "project_root": "baselines/pristine/slot_096/workspace/sharetribe__dev-docs__736e650d945b/dev-docs-736e650d945b05a5532c3a607b7147049a0c35aa",
+  "quality_pass": true,
+  "repo_id": "sharetribe__dev-docs__736e650d945b",
+  "skip_build": false,
+  "skip_install": true,
+  "state_capture": "baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b/state_capture.json",
+  "states_dir": "baselines/pristine/slot_096/states/sharetribe__dev-docs__736e650d945b",
+  "status": "passed"
+}
+
+--STDERR--

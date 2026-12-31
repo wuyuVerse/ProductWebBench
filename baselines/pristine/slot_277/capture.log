@@ -1,0 +1,28 @@
+{
+  "capture": {
+    "command": "node productwebbench/tools/playwright_capture.js baselines/pristine/slot_277/states/preetsuthar17__discord-bot-website-template__8604fad976fb/capture_config.json",
+    "cwd": "baselines/pristine/slot_277/workspace/preetsuthar17__discord-bot-website-template__8604fad976fb/discord-bot-website-template-8604fad976fb23b4943b9c6cdbde79f03895f20e",
+    "duration_sec": 174.991,
+    "exit_code": 0,
+    "stderr_path": "baselines/pristine/slot_277/states/preetsuthar17__discord-bot-website-template__8604fad976fb/logs/capture.stderr.log",
+    "stdout_path": "baselines/pristine/slot_277/states/preetsuthar17__discord-bot-website-template__8604fad976fb/logs/capture.stdout.log",
+    "timed_out": false
+  },
+  "dev_server": {
+    "command": "node baselines/pristine/slot_277/workspace/preetsuthar17__discord-bot-website-template__8604fad976fb/discord-bot-website-template-8604fad976fb23b4943b9c6cdbde79f03895f20e/node_modules/next/dist/bin/next dev --hostname 127.0.0.1 --port 4100",
+    "message": "HTTP 404",
+    "port": 4100,
+    "ready": true
+  },
+  "failure_stage": null,
+  "project_root": "baselines/pristine/slot_277/workspace/preetsuthar17__discord-bot-website-template__8604fad976fb/discord-bot-website-template-8604fad976fb23b4943b9c6cdbde79f03895f20e",
+  "quality_pass": true,
+  "repo_id": "preetsuthar17__discord-bot-website-template__8604fad976fb",
+  "skip_build": true,
+  "skip_install": true,
+  "state_capture": "baselines/pristine/slot_277/states/preetsuthar17__discord-bot-website-template__8604fad976fb/state_capture.json",
+  "states_dir": "baselines/pristine/slot_277/states/preetsuthar17__discord-bot-website-template__8604fad976fb",
+  "status": "passed"
+}
+
+--STDERR--
